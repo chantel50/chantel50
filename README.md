@@ -1,6 +1,6 @@
 # Hi, I'm Favour 👋
 
-### Junior Cloud & DevOps Engineer
+### Cloud & DevOps Engineer
 
 I'm a Computer Science graduate with a background in Cloud Engineering, currently building my skills in DevOps.
 
